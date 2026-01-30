@@ -1,0 +1,14 @@
+body {
+font-family: Arial, sans-serif;
+background: #0f172a;
+color: white;
+}
+main {
+width: 400px;
+margin: auto;
+}
+button {
+background: #38bdf8;
+border: none;
+padding: 5px;
+}
